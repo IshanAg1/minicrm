@@ -1,0 +1,8 @@
+# Local database and Python cache files are never committed.
+crm.db
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+*.zip
+*.csv
+!tests/*.csv
