@@ -1,0 +1,8 @@
+# Export Lead CRM — Python packages
+# Install them all at once with:  pip install -r requirements.txt
+#
+# Tested with: streamlit 1.67.0, pandas 2.2.3, plotly 7.2.0
+# (pandas pulls in numpy automatically; Streamlit pulls in pyarrow, pillow, etc.)
+streamlit>=1.46
+pandas>=2.0
+plotly>=5.18
